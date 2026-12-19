@@ -1,7 +1,7 @@
 # Green Grocery Management System
 
 <p align="center">
-  <h1 align="center">Green Grocery</h1>
+  <h1 align="center">Superstores-ERP</h1>
   <p align="center">A Smart Grocery Store & Business Management System</p>
 </p>
 
