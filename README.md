@@ -69,7 +69,7 @@ git clone YOUR_REPOSITORY_URL
 Navigate to the project directory:
 
 ```bash
-cd green-grocery
+cd Superstores-ERP
 ```
 
 Install the required dependencies according to the Laravel for Go installation documentation.
