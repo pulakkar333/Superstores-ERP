@@ -6,10 +6,6 @@
 
 \<p align="center">   Manage your grocery business efficiently with an integrated ERP solution for sales, inventory, purchasing, customers, suppliers and business analytics. \</p>
 
-\<p align="center">   \<img src="docs/images/banner.png" alt="Green Grocery ERP Banner" width="100%"> \</p>
-
-\<p align="center">   \<a href="[https://github.com/pulakkar333/Superstores-ERP](https://github.com/pulakkar333/Superstores-ERP)">\<img src="[https://img.shields.io/badge/Project-Superstores--ERP-16A34A?style=for-the-badge](https://img.shields.io/badge/Project-Superstores--ERP-16A34A?style=for-the-badge)" alt="Project">\</a>   \<img src="[https://img.shields.io/badge/Backend-Laravel%20for%20Go-16A34A?style=for-the-badge](https://img.shields.io/badge/Backend-Laravel%20for%20Go-16A34A?style=for-the-badge)" alt="Backend">   \<img src="[https://img.shields.io/badge/Frontend-React-61DAFB?style=for-the-badge](https://img.shields.io/badge/Frontend-React-61DAFB?style=for-the-badge)" alt="React">   \<img src="[https://img.shields.io/badge/Language-TypeScript-3178C6?style=for-the-badge](https://img.shields.io/badge/Language-TypeScript-3178C6?style=for-the-badge)" alt="TypeScript">   \<img src="[https://img.shields.io/badge/License-MIT-blue?style=for-the-badge](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)" alt="MIT License"> \</p>
-
 ---
 
 ## 📌 Overview
