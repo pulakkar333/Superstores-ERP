@@ -1,4 +1,4 @@
-# Green Grocery Management System
+# Superstores-ERP Management System
 
 <p align="center">
   <h1 align="center">Superstores-ERP</h1>
