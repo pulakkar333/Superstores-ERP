@@ -1,13 +1,5 @@
 # 🛒 Superstores ERP
 
-\<p align="center">
-&#x20; \<strong>A Smart, Modern & Scalable Grocery Management Platform\</strong>
-\</p>
-
-\<p align="center">   Manage your grocery business efficiently with an integrated ERP solution for sales, inventory, purchasing, customers, suppliers and business analytics. \</p>
-
----
-
 ## 📌 Overview
 
 **Green Grocery** is a modern Grocery Store Management and Enterprise Resource Planning (ERP) system designed to streamline everyday grocery business operations.
