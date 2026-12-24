@@ -6,9 +6,98 @@
 
 @source inline("flex items-center justify-between gap-1 rounded-md border border-gray-200 border-gray-300 border-gray-900 bg-gray-900 hover:bg-gray-50 px-3 py-1.5 text-sm text-white text-gray-400 text-gray-700");
 
+@custom-variant dark (&:where(.dark, .dark *));
+
 @theme {
     --font-sans:
         'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
         'Segoe UI Symbol', 'Noto Color Emoji';
     --font-serif: 'Instrument Serif', ui-serif, Georgia, serif;
+}
+
+/* Colors are variables so dark mode and a company's theme only swap values. */
+@theme inline {
+    --color-canvas: var(--canvas);
+    --color-surface: var(--surface);
+    --color-raised: var(--raised);
+    --color-line: var(--line);
+    --color-ink: var(--ink);
+    --color-muted: var(--muted);
+    --color-accent: var(--accent);
+    --color-accent-ink: var(--accent-ink);
+    --color-accent-soft: var(--accent-soft);
+    --color-danger: var(--danger);
+    --color-danger-soft: var(--danger-soft);
+    --color-warning: var(--warning);
+    --color-warning-soft: var(--warning-soft);
+    --color-info: var(--info);
+    --color-info-soft: var(--info-soft);
+    --color-side: var(--side);
+    --color-side-ink: var(--side-ink);
+    --color-side-active: var(--side-active);
+}
+
+:root,
+.light {
+    color-scheme: light;
+    --canvas: #f5f7f5;
+    --surface: #ffffff;
+    --raised: #f8faf8;
+    --line: #dfe5e0;
+    --ink: #1b2620;
+    --muted: #5b6a62;
+    --accent: #147a43;
+    --accent-ink: #ffffff;
+    --accent-soft: #e6f4eb;
+    --danger: #b42318;
+    --danger-soft: #fdeceb;
+    --warning: #9a5b00;
+    --warning-soft: #fdf3dc;
+    --info: #1d5fa8;
+    --info-soft: #e8f0fa;
+    --side: #101d17;
+    --side-ink: #d0d8d2;
+    --side-active: #19783f;
+}
+
+.dark {
+    color-scheme: dark;
+    --canvas: #0b120e;
+    --surface: #121b16;
+    --raised: #18231d;
+    --line: #27352d;
+    --ink: #e5ece7;
+    --muted: #98a79e;
+    --accent: #45c07c;
+    --accent-ink: #05140b;
+    --accent-soft: #16301f;
+    --danger: #ff8a7d;
+    --danger-soft: #3a1714;
+    --warning: #f2b84b;
+    --warning-soft: #33260b;
+    --info: #86b7f0;
+    --info-soft: #14263b;
+    --side: #0d1712;
+}
+
+@layer base {
+    :focus-visible {
+        outline: 2px solid var(--accent);
+        outline-offset: 2px;
+    }
+
+    button:not(:disabled),
+    select:not(:disabled),
+    summary {
+        cursor: pointer;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    ::before,
+    ::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+    }
 }

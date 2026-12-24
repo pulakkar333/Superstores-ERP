@@ -3,12 +3,21 @@ package tests
 import (
 	"testing"
 
+	laravel "go.laravel.com"
 	"go.laravel.com/laraveltest"
 
+	"app/access"
 	"app/bootstrap"
 )
 
 func New(t testing.TB, with ...laraveltest.Option) *laraveltest.Client {
+	return Boot(t, bootstrap.Options(), with...)
+}
+
+// Boot starts the application with options a test has changed.
+func Boot(t testing.TB, options laravel.Options, with ...laraveltest.Option) *laraveltest.Client {
+	t.Helper()
+
 	with = append([]laraveltest.Option{
 		laraveltest.Env(map[string]string{
 			"APP_ENV":              "testing",
@@ -29,5 +38,10 @@ func New(t testing.TB, with ...laraveltest.Option) *laraveltest.Client {
 		laraveltest.RefreshDatabase,
 	}, with...)
 
-	return laraveltest.New(t, bootstrap.Options(), with...)
+	client := laraveltest.New(t, options, with...)
+	if _, err := access.Sync(client.Context(), false); err != nil {
+		t.Fatal(err)
+	}
+
+	return client
 }

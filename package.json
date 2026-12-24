@@ -14,17 +14,29 @@
         "check:fix": "vp check --fix"
     },
     "dependencies": {
+        "@hookform/resolvers": "^7.0.22",
         "@inertiajs/react": "^3.8.0",
         "@inertiajs/vite": "^3.8.0",
         "@tailwindcss/vite": "^4.3.3",
+        "@tanstack/react-table": "^9.3.1",
         "@types/react": "^19.3.0",
         "@types/react-dom": "^19.3.0",
         "@vitejs/plugin-react": "^6.1.1",
+        "clsx": "^2.1.1",
+        "date-fns": "^4.4.0",
+        "html5-qrcode": "^2.3.9",
+        "lucide-react": "^1.94.0",
         "react": "^19.3.0",
+        "react-barcode": "^1.6.1",
         "react-dom": "^19.3.0",
+        "react-hook-form": "^7.94.0",
+        "recharts": "^3.11.3",
+        "sonner": "^2.0.8",
+        "tailwind-merge": "^3.7.3",
         "tailwindcss": "^4.3.3",
         "typescript": "^5.9.3",
-        "vite": "npm:@voidzero-dev/vite-plus-core@8.3.8001"
+        "vite": "npm:@voidzero-dev/vite-plus-core@8.3.8001",
+        "zod": "^4.6.7"
     },
     "devDependencies": {
         "@types/node": "^22.13.5",
